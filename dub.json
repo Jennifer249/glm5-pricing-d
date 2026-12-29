@@ -1,0 +1,9 @@
+{
+  "name": "glm5-pricing",
+  "description": "Token cost, prompt-cache savings, and monthly budget calculator in D for GLM 5.3 API workloads.",
+  "authors": ["GLM 5 Pricing Contributors"],
+  "copyright": "Copyright © 2026, GLM 5 Pricing Contributors",
+  "license": "MIT",
+  "homepage": "https://glm5.app/blog/glm-5-3-pricing",
+  "targetType": "library"
+}
